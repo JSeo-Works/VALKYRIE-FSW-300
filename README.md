@@ -9,7 +9,7 @@
 >
 > *This project began with a simple wish from my son—who loves fighter jets and wanted an original one of his own.*
 
-📦 **Download the Print & 3D Asset Packs:** All downloadable binaries—the **STL Print Pack (`.zip`)**, **Blender 4-Livery PBR Pack (`.zip`)**, **Offline 3D Viewer (`.html`)**, and **`SHA256SUMS.txt`**—are published under [**GitHub Releases**](https://github.com/JSeo-Works/VALKYRIE-FSW-300/releases/latest) so the repository tree stays lightweight and downloads remain cleanly versioned.
+📦 **Download the Print & 3D Asset Packs:** All downloadable binaries—the **Standard FDM STL Pack (`.zip`)**, **PA12 SLS Powder-Free Pack (`.zip`)**, **Blender 4-Livery PBR Pack (`.zip`)**, **Offline 3D Viewer (`.html`)**, and **`SHA256SUMS.txt`**—are published under [**GitHub Releases**](https://github.com/JSeo-Works/VALKYRIE-FSW-300/releases/latest) so the repository tree stays lightweight and downloads remain cleanly versioned.
 
 ![Valkyrie FSW-300 Final Reference Hero](./images/final_rev68_reference_hero.jpg)
 
@@ -71,12 +71,18 @@ All components fit comfortably on standard `220 × 220 mm` beds with minimal sup
 | `10_fuselage_coupler.stl` | Internal structural joiner plug (locks `01` and `02` seamlessly) | `18.6 × 21.9 × 17.9` | Any | ~1.0 g / ~2.0 g |
 | `09_display_stand.stl` | Desk display stand (`15.25°` climb angle) | `96.0 × 84.0 × 79.4` | Matte Black (20% infill) | ~61.6 g / ~117.5 g |
 
-### B. 1-Piece Monocoque Version (`stl/onepiece/`) — *For 300×300+ mm Beds or SLS*
+### B. 1-Piece Monocoque Version (`stl/onepiece/` inside FDM ZIP) — *For 300×300+ mm FDM Beds*
 
 | File | Description | Exact Bounding Box (mm) | Est. Mass (LW-PLA / PLA 15%) |
 | :--- | :--- | :---: | :---: |
 | `valkyrie_fsw300_onepiece.stl` | Complete unified flow-through glider airframe (Rev 6.8) | `286.0 × 299.4 × 72.1` | ~88.5 g / ~168.8 g |
 | `valkyrie_fsw300_ballast_cap.stl` | Flush belly coin-pocket cover | `25.6 × 25.6 × 2.3` | ~0.7 g / ~1.4 g |
+
+### C. PA12 SLS Edition (`valkyrie-fsw300-rev6.8-sls-pack.zip`) — *Zero Trapped Powder + Reinforced `≥ 1.30 mm` Edges*
+Designed specifically for powder-bed PA12 SLS printing (such as JLC3DP `3201PA-F Nylon`): every STL is verified as a **single connected shell (`0` sealed powder pockets)** with `0` self-intersections and `0` cross-part collisions, while trailing edges (`1.30 mm`) and tips (`1.65–1.75 mm`) are thickened to pass industrial SLS DFM checks cleanly.
+
+- **9-Part Modular SLS Kit (`stl/modular_sls/`):** Complete 9-part airframe (stand excluded to keep SLS shipping compact) featuring powder-free `02_fuselage_rear_sls.stl` (`109.15 cm³`) and drop-in thickened `04/05_wing_*_thick.stl` + `06/07_vtail_*_thick.stl` (`203.9 g` empty PA12 mass; add **3–4 standard 100-won coins** in the 6.0 mm belly pocket for `SM = +4.5% to +7.0%`).
+- **1-Piece SLS Airframe (`stl/onepiece/valkyrie_fsw300_onepiece_sls.stl`):** Single-shell `209.91 cm³` airframe routing the central lightening core through a smooth `Ø9.0 × 11.0 mm` powder-drain elbow hidden underneath `valkyrie_fsw300_ballast_cap.stl`.
 
 ---
 
