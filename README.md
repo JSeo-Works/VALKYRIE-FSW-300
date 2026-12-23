@@ -84,6 +84,20 @@ Designed specifically for powder-bed PA12 SLS printing (such as JLC3DP `3201PA-F
 - **9-Part Modular SLS Kit (`stl/modular_sls/`):** Complete 9-part airframe (stand excluded to keep SLS shipping compact) featuring powder-free `02_fuselage_rear_sls.stl` (`109.15 cm³`) and drop-in thickened `04/05_wing_*_thick.stl` + `06/07_vtail_*_thick.stl` (`203.9 g` empty PA12 mass; add **3–4 standard 100-won coins** in the 6.0 mm belly pocket for `SM = +4.5% to +7.0%`).
 - **1-Piece SLS Airframe (`stl/onepiece/valkyrie_fsw300_onepiece_sls.stl`):** Single-shell `209.91 cm³` airframe routing the central lightening core through a smooth `Ø9.0 × 11.0 mm` powder-drain elbow hidden underneath `valkyrie_fsw300_ballast_cap.stl`.
 
+### D. Physical PA12 SLS Build & Honest Field-Test Report (`3201PA-F` Charcoal Nylon)
+Verified via a commercial 9-part PA12 SLS build (`3201PA-F` charcoal nylon airframe + contrasting white canopy):
+- **Geometry & Dry-Fit (Pass):** Zero thermal warpage across the `299.4 mm` forward-swept wingspan, flush fore-aft panel seam around the internal 3-port coupler bulkhead, coplanar sculpted `3.50 mm` LERX wing roots, and unobstructed flow-through intake-to-nozzle ducts.
+- **FDM-to-SLS Tolerance Note:** Because the `0.20–0.25 mm` per-side joint clearances were originally tuned for `0.4 mm` FDM nozzle swell, glass-bead-blasted PA12 SLS tabs exhibit a looser slip fit (`~0.5 mm` play). Apply 1–2 layers of thin tape along the wing and V-tail root tabs for a snug friction fit, or bond permanently with gel-type CA / epoxy adhesive.
+- **Real-World Flight & Durability Findings (Honest Limitations — Read Before Printing as a Toy):**
+  - **Ballistic Throw, Not True Gliding (in PA12 SLS):** At `~220 g` ballasted (`~112 g/dm²` wing loading — nearly `10×` a balsa chuck glider), even a firm adult throw travels mostly on ballistic momentum ("like throwing a sleek stone" where true aerodynamic gliding is hard to separate from throw velocity), and a young child's lower launch speed dives nose-first immediately. Treat the PA12 SLS edition primarily as a **display-grade physical prototype**; meaningful hand-launched gliding requires drastically lower mass/wing loading (e.g., ultra-lightweight foaming LW-PLA or foam with larger wing area).
+  - **Thin-Surface Impact Fracture:** Despite thickening trailing edges to `1.30 mm`, the thin V-tails (`06/07`) and rear horizontal stabilizer tip snapped cleanly on hard ground impact right at the sharp `90°` blind-socket root stress risers (while the nose, canards, and main wings survived intact). Any future throwable revision needs thicker root cross-sections, generous fillets, and lower-mass wing loading.
+
+![Physical PA12 SLS Assembled Build](./images/physical_sls_assembled_hero.jpg)
+
+![Physical PA12 SLS 9-Part Modular Kit](./images/physical_sls_9parts_knolling.jpg)
+
+![Post-Flight Test Durability Inspection](./images/physical_sls_flight_test_damage.jpg)
+
 ---
 
 ## 4. Aerodynamics & Flight Simulation
@@ -149,7 +163,21 @@ Download **`valkyrie-fsw300-rev6.8-offline-3d-viewer.html`** from [**GitHub Rele
 
 ---
 
-## 8. License & Prior-Art Notice
+## 8. What's Next — V2 `NGAD-350` 6th-Gen Stealth Glider *(Coming Soon)*
+
+A failed first flight isn't the end of the runway—it's the design spec for **Mk.2**.  
+Every real-world lesson from the `Valkyrie FSW-300` field test (plus my son's verdict that *swept-back wings look cooler*) is already driving a ground-up 6th-generation stealth redesign (**`NGAD-350`**, currently completing pre-print CAD & physics verification):
+
+- **~3.3× Lower Wing Loading (Same PA12 SLS Process):** Expanding to a `350 mm` cranked-arrow Blended Wing Body (`3.75 dm²` wing area) and cutting ready-to-fly mass from `~220 g` down to **`~125–139 g` (`33–37 g/dm²`)** for genuine hand-launched gliding instead of ballistic stone flight.
+- **Zero-Coin Out-of-the-Box Balance:** Eliminating external coin ballast pockets completely via natural nose/nacelle mass distribution (`SM +8.0%–8.3%` as-printed).
+- **Zero Fragile Snap-In Tails:** Replacing thin `90°`-socket V-tails (`0.06×` impact SF) with toughened integral curved winglets (`A1`) or a filleted dorsal spine blade (`A2`), cutting landing root stress by **>40× (`SF >= 2.5×`)**.
+- **True Straight-Through F-22 Ducts & 2D Nozzles:** Crisp angular F-22 caret intakes, straight-through twin daylight engine tunnels (`0` trapped SLS powder), projecting 2D vectoring nozzles, and **SLS-calibrated `0.12 mm` clearances** in both 1-piece and compact 2-piece split kits.
+
+*Stay tuned for the upcoming `NGAD-350` physical build and outdoor rematch.* 🚀
+
+---
+
+## 9. License & Prior-Art Notice
 
 Copyright © 2026 **JSeo-Works** ([github.com/JSeo-Works](https://github.com/orgs/JSeo-Works/repositories)).
 
